@@ -1,0 +1,11 @@
+{
+  "name": "雀壇神算",
+  "short_name": "雀壇神算",
+  "lang": "zh-HK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14603D",
+  "theme_color": "#14603D",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

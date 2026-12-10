@@ -1,0 +1,33 @@
+/* Design tokens: the ONLY place raw colours, sizes and timings live (docs/STYLE.md). Components use var(--*) only.
+   Light/dark follows the system; data-theme="light|dark" on <html> overrides it. Mahjong table (D-043): green felt page, ivory tile cards, gold actions. */
+:root {
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+  --fs-sm: .9375rem; --fs-md: 1.0625rem; --fs-lg: clamp(1.2rem, 1.1rem + .5vw, 1.4rem); --fs-xl: clamp(1.6rem, 1.3rem + 1.4vw, 2.4rem);
+  --lh: 1.5; --fw-bold: 700;
+  --r-sm: 8px; --r-md: 14px; --r-pill: 999px;
+  --tap: 48px; --tap-min: 44px; --focus-w: 3px;
+  --content: 640px;
+  --tile-w: 30px;
+  --c-felt: #0E4A2E; --c-felt-text: #FBF8F1; --c-gold: #BF9136; --c-gold-bright: #FFD76A; --avatar: 52px;
+  --c-p0: #0F766E; --c-p1: #9A3412; --c-p2: #1F5AA6; --c-p3: #7C3A8C; --c-on-avatar: #FFFFFF;
+  --c-tile: #FBF8F1; --c-tile-line: #B9B09A; --c-tile-ink: #15201D; --c-tile-red: #B3261E; --c-tile-green: #1B7F4B; --c-tile-blue: #1F5AA6;
+  --dur-ui: 180ms; --ease-out: cubic-bezier(.2, .8, .2, 1);
+
+  /* On the felt */
+  --c-bg: #14603D; --c-text: #FBF8F1; --c-muted: #D3E7DB; --c-line: #6FA287;
+  --c-primary: #FFD76A; --c-on-primary: #1B2A20; --c-ok: #B9F6CA; --c-danger: #FFC9C0; --c-warn: #FFD76A;
+  /* On ivory cards (styles.css re-points the tokens above to these) */
+  --c-surface: #FBF8F1; --c-card-text: #15201D; --c-card-muted: #4F5E57; --c-card-line: #CBC3AC; --c-card-primary: #0B6B3F;
+  --c-card-on-primary: #FFFFFF; --c-card-ok: #14693A; --c-card-danger: #B3261E; --c-card-warn: #7A4F00;
+  --c-tile-back: #2F9461; --c-glow: #2A8A5B; --c-wood: #6B3F1D; --c-tier1: #CDEFD6; --tile-edge: 0 3px 0 var(--c-tile-back);
+}
+:root[data-theme="dark"] {
+  --c-bg: #0B2E1E; --c-surface: #E9E4D6; --c-felt: #06200F; --c-line: #3F6B54;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --c-bg: #0B2E1E; --c-surface: #E9E4D6; --c-felt: #06200F; --c-line: #3F6B54;
+  }
+}
+@media (prefers-reduced-motion: reduce) { :root { --dur-ui: 0ms; } }

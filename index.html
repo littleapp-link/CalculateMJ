@@ -1,0 +1,24 @@
+<!doctype html>
+<!-- App shell: AdSense account meta + CSP identical to the littleapp.link router (D-008); the AdSense script is added by src/ui/ads.ts after consent. -->
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="google-adsense-account" content="ca-pub-7110819276961376">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net https://ep2.adtrafficquality.google; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; frame-src https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net; connect-src 'self' https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net https://*.adtrafficquality.google https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="麻雀記分工具（香港、台灣、日本及跑馬仔）：三按記錄一局，自動計算並找數，內附麻雀教學。">
+  <title>雀壇神算 🀄</title>
+  <meta name="theme-color" content="#14603D">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="modulepreload" href="js/main.js">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>雀壇神算需要啟用 JavaScript。</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
